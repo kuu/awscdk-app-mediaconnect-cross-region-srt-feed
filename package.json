@@ -1,0 +1,29 @@
+{
+  "name": "awscdk-app-mediaconnect-cross-region-srt-feed",
+  "version": "0.1.0",
+  "bin": {
+    "awscdk-app-mediaconnect-cross-region-srt-feed": "bin/awscdk-app-mediaconnect-cross-region-srt-feed.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "cdk": "cdk",
+    "deploy": "cdk deploy --all --require-approval never --progress events",
+    "destroy": "cdk destroy --all --force"
+  },
+  "devDependencies": {
+    "@types/jest": "^30",
+    "@types/node": "^24.10.1",
+    "aws-cdk": "2.1117.0",
+    "jest": "^30",
+    "ts-jest": "^29",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.247.0",
+    "awscdk-construct-mediaconnect-flow": "^0.0.35",
+    "constructs": "^10.5.0"
+  }
+}
